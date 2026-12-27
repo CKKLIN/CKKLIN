@@ -47,6 +47,9 @@
 <!-- PROJECTS:START -->
 <div align="center">
    <h2 align="center"><strong> 😶‍🌫️ 项目展示 | Projects 😶‍🌫️ </strong></h2><br>
+   <a href="https://github.com/CKKLIN/netPulse" target="_blank">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=CKKLIN&theme=dark&repo=netPulse" width="49%" alt=""/>
+  </a>
    <a href="https://github.com/CKKLIN/MUERZHI-Multi-functional-AI-Floating-Ball" target="_blank">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=CKKLIN&theme=dark&repo=MUERZHI-Multi-functional-AI-Floating-Ball" width="49%" alt=""/>
   </a>
@@ -67,9 +70,6 @@
   </a>
    <a href="https://github.com/CKKLIN/ERZHI-Extract-Original-Back-End" target="_blank">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=CKKLIN&theme=dark&repo=ERZHI-Extract-Original-Back-End" width="49%" alt=""/>
-  </a>
-   <a href="https://github.com/CKKLIN/ERZHI-Extract-Original" target="_blank">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=CKKLIN&theme=dark&repo=ERZHI-Extract-Original" width="49%" alt=""/>
   </a>
 </div>
 <!-- PROJECTS:END -->
